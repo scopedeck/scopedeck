@@ -15,3 +15,5 @@ day,version,os,arch,kind,country,n
 2026-12-17,0.1.1,windows,x64,desktop,CA,2
 2026-12-18,0.1.1,windows,x64,desktop,CA,3
 2026-12-18,0.1.1,windows,x64,desktop,US,1
+2026-12-24,0.1.1,macos,arm64,desktop,PL,3
+2026-12-25,0.1.1,windows,x64,desktop,US,3
